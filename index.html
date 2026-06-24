@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For The Cutest Girl Afifa❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg,#ffd6e7,#fff0f5);
+    font-family: 'Comic Sans MS', cursive;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.card {
+    background:white;
+    width:350px;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+    animation:pop 1s;
+}
+
+@keyframes pop {
+    from{
+        transform:scale(0);
+    }
+    to{
+        transform:scale(1);
+    }
+}
+
+h1 {
+    color:#ff4d88;
+}
+
+p {
+    color:#555;
+    font-size:18px;
+}
+
+button {
+    background:#ff4d88;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:17px;
+    margin:10px;
+}
+
+button:hover {
+    background:#ff1f6d;
+}
+
+#no {
+    position:absolute;
+}
+
+.heart {
+    position:absolute;
+    color:#ff5c99;
+    animation:fall linear infinite;
+}
+
+@keyframes fall {
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(100vh);
+    }
+}
+
+.hidden {
+    display:none;
+}
+
+#message {
+    font-size:20px;
+    color:#ff4d88;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+<h1>Hey My Moon ❤️</h1>
+
+<p>
+I made something special for the cutest girl in my world ✨
+</p>
+
+
+<div id="message"></div>
+
+
+<button onclick="showLove()">
+Click Me 😌
+</button>
+
+
+<br>
+
+
+<button id="yes" onclick="yesClick()">
+Yes ❤️
+</button>
+
+
+<button id="no" onmouseover="moveButton()">
+No 😏
+</button>
+
+
+</div>
+
+
+
+<script>
+
+
+let text =
+"Warning ⚠️ You are officially too cute. My heart has stopped working because of you ❤️";
+
+
+let i=0;
+
+function typing(){
+
+if(i < text.length){
+
+document.getElementById("message").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,50);
+
+}
+
+}
+
+typing();
+
+
+
+function showLove(){
+
+alert("Surprise 😍 You just unlocked unlimited smiles and hugs ❤️");
+
+}
+
+
+
+function moveButton(){
+
+let btn=document.getElementById("no");
+
+btn.style.left=Math.random()*80+"vw";
+
+btn.style.top=Math.random()*80+"vh";
+
+}
+
+
+
+function yesClick(){
+
+document.querySelector(".card").innerHTML=
+
+`
+<h1>YAY ❤️</h1>
+
+<p>
+I knew you couldn't say no 😌✨
+</p>
+
+<p>
+You are my favorite notification, 
+my happiest thought and the reason behind my smile ❤️
+</p>
+
+`;
+
+}
+
+
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(3+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},8000);
+
+}
+
+
+setInterval(createHeart,300);
+
+
+</script>
+
+
+</body>
+</html>
